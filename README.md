@@ -44,3 +44,12 @@ I will update this repository as I progress and learn new concepts.
 
 ---
 *Learning step by step. Improving every day.*
+## LeetCode Progress
+
+I am solving LeetCode problems to improve my problem-solving skills and prepare for technical interviews.
+
+### Solved Problems
+
+| No. | Problem | Difficulty | Language | Solution |
+|---|---|---|---|---|
+| 9 | Palindrome Number | Easy | Java | [View Solution](Java/PalindromeNumber.java) |
