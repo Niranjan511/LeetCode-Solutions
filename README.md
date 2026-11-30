@@ -2,27 +2,45 @@
 
 Welcome to my LeetCode journey!
 
-I am a Computer Science Engineering student learning Data Structures and Algorithms and improving my problem-solving skills.
+I am a Computer Science Engineering student currently learning Data Structures and Algorithms and improving my problem-solving skills through coding practice.
+
+## About Me
+
+- B.E. Computer Science Engineering Student
+- Learning Data Structures and Algorithms
+- Practicing problem-solving
+- Interested in software development and technology
 
 ## Programming Languages
+
 - Java
 
-## Problems Solved
+## Progress
 
-| No. | Problem | Difficulty | Language |
-|-----|---------|------------|----------|
-| 1 | Two Sum | Easy | Java |
+I am just beginning my LeetCode journey. This repository will contain the problems I solve and the approaches I learn.
 
-## Topics
+## Topics I Plan to Learn
+
 - Arrays
 - Strings
-- Hashing
 - Searching
 - Sorting
-- Data Structures
-- Algorithms
+- Hashing
+- Linked Lists
+- Stacks and Queues
+- Trees
+- Graphs
+- Dynamic Programming
 
-## Goal
-Practice consistently, improve problem-solving skills, and prepare for technical interviews.
+## My Goal
 
-I will regularly update this repository with my solutions and learning progress.
+- Develop strong logical thinking.
+- Understand algorithms rather than memorize solutions.
+- Write clean and efficient code.
+- Practice consistently.
+- Prepare for technical interviews.
+
+I will update this repository as I progress and learn new concepts.
+
+---
+*Learning step by step. Improving every day.*
