@@ -53,3 +53,4 @@ I am solving LeetCode problems to improve my problem-solving skills and prepare 
 | No. | Problem | Difficulty | Language | Solution |
 |---|---|---|---|---|
 | 9 | Palindrome Number | Easy | Java | [View Solution](Java/PalindromeNumber.java) |
+| 231 | Power of Two | [Java](Java/PowerOfTwo.java) | Easy |
