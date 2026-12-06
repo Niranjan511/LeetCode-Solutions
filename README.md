@@ -51,6 +51,8 @@ I am solving LeetCode problems to improve my problem-solving skills and prepare 
 ### Solved Problems
 
 | No. | Problem | Difficulty | Language | Solution |
+| No. | Problem | Difficulty | Language | Solution |
 |---|---|---|---|---|
 | 9 | Palindrome Number | Easy | Java | [View Solution](Java/PalindromeNumber.java) |
-| 231 | Power of Two | [Java](Java/PowerOfTwo.java) | Easy |
+| 7 | Reverse Integer | Medium | Java | [View Solution](Java/ReverseInteger.java) |
+| 231 | Power of Two | Easy | Java | [View Solution](Java/PowerOfTwo.java) |
