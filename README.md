@@ -56,3 +56,5 @@ I am solving LeetCode problems to improve my problem-solving skills and prepare 
 | 9 | Palindrome Number | Easy | Java | [View Solution](Java/PalindromeNumber.java) |
 | 7 | Reverse Integer | Medium | Java | [View Solution](Java/ReverseInteger.java) |
 | 231 | Power of Two | Easy | Java | [View Solution](Java/PowerOfTwo.java) |
+| 4 | Add Digits | Easy | Java | [View Solution](Java/AddDigits.java) |
+
